@@ -1,0 +1,13 @@
+*.jnlp
+*.jar
+*.pack.gz
+*.dll
+*.log
+*.trace
+*.tmp
+*.key
+*.pem
+*.crt
+.vscode/
+.idea/
+TestResults/
