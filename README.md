@@ -4,6 +4,10 @@ Run legacy Supermicro / ATEN Java iKVM consoles on 64-bit Windows using a local 
 
 This is the Windows companion to [supermicro-legacy-ikvm-fedora](https://github.com/grubbs-dev/supermicro-legacy-ikvm-fedora). It contains scripts and documentation only. It does not include Supermicro or ATEN binaries, a JNLP file, credentials, session tokens, or BMC-specific private addresses.
 
+## Infrastructure project boundary
+
+This repository documents a Windows iKVM compatibility workflow; it is not the source of truth for GrubbsNet, BLACKSITE, or LEVIATHAN infrastructure state. The December 6, 2026 commissioning record is intentionally not reproduced here. In particular, this project must not be used to infer SMART-test completion, a Proxmox upgrade, full BMC hardening, native restore capability, or verified Tailscale connectivity. Keep commissioning evidence, topology, inventory, and operational decisions in the designated infrastructure documentation, without copying private addresses, credentials, keys, or raw diagnostic backups into this public repository.
+
 ## Tested workflow
 
 The known-good workflow on Windows is:
